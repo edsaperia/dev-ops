@@ -42,13 +42,13 @@ A cloud session works through a GitHub proxy that lets it push only branches and
 - **invite a collaborator or change anyone's access** (2026-10-23);
 - **reach a repository the Claude GitHub app has not been given**, including one just created in an organisation that grants it selected repositories only (2026-10-23).
 
-Creating a repository through the GitHub connector has worked (2026-10-23) and may be tried first (C, step 1).
+Creating a repository through the GitHub connector worked (2026-10-23, twice on 2026-11-27) until that connector was retired (2026-11-30); its REST equivalent may be tried first (C, step 1).
 
 ## C. Taking on a project: its coordinator, start to finish
 
 The order the dev-ops coordinator follows when the owner brings a project in, new or existing (2026-10-02). Each step names who does it; the owner's steps go on their questions page as tasks with a one-tap button.
 
-1. **Reach the repository** (dev-ops). For a new project with no repository yet, dev-ops first tries the GitHub connector's `create_repository` (it worked on 2026-10-23, once the owner had chosen the name and visibility); if that is refused, as it was on 2026-10-03, the owner creates the empty repository from a task on their page with a large button to `https://github.com/new?owner=<owner>&name=<project>&visibility=private`. A repository new to an organisation whose Claude app reaches only selected repositories also needs the owner to add it there (2026-10-23), then the coordinator is opened on it. For an existing one, attach it with `add_repo`. If it can't be reached, the Claude GitHub app needs access to it, which only the owner can give. Put a task on the owner's page with a large button to https://github.com/apps/claude/installations/select_target, since nothing else can proceed.
+1. **Reach the repository** (dev-ops). For a new project with no repository yet, dev-ops first tries `gh api -X POST user/repos -f name=<project> -F private=<true|false> -F auto_init=true` once the owner has chosen the name and visibility (the GitHub connector's `create_repository` did this on 2026-10-23 and 2026-11-27 and was retired on 2026-11-30; the REST call is untried here); if that is refused, as it was on 2026-10-03, the owner creates the empty repository from a task on their page with a large button to `https://github.com/new?owner=<owner>&name=<project>&visibility=private`. A repository new to an organisation whose Claude app reaches only selected repositories also needs the owner to add it there (2026-10-23), then the coordinator is opened on it. For an existing one, attach it with `add_repo`. If it can't be reached, the Claude GitHub app needs access to it, which only the owner can give. Put a task on the owner's page with a large button to https://github.com/apps/claude/installations/select_target, since nothing else can proceed.
 2. **Read it** (dev-ops, a subagent on Opus allowed). Find out:
    - what it is and who uses it;
    - whether a push to `main` deploys, and how;
