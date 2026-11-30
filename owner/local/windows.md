@@ -2,6 +2,7 @@
 
 For agents running on Ed's own machine (Windows 11, PowerShell 5.1, Git Bash). Cloud sessions and CI runners are Linux and can ignore this file.
 
+- **The SessionStart hook in `~/.claude/settings.json` prints Ed's rules into every laptop session**, and lives outside this repository. Its command is `git -C ~/dev/dev-ops pull -q --ff-only >/dev/null 2>&1; cat ~/dev/dev-ops/AGENTS.md ~/dev/dev-ops/CONVENTIONS.md ~/dev/dev-ops/owner/local/windows.md`. **Moving or renaming any of those three files breaks it**: `cat` fails and none of them reach the session (2026-10-23 to 2026-11-30). Whoever moves one changes the hook, and the path in `~/.claude/CLAUDE.md`, on the laptop too.
 - **Never rewrite source files with `Get-Content`/`Set-Content`**: UTF-8 read as ANSI turns non-ASCII into mojibake, and `-Encoding utf8` adds a BOM. Use an edit tool.
 - **`sed -i` and `perl -pi` in Git Bash strip CRs from the whole file.** In a CRLF repo a one-line substitution rewrites every line. Use an edit tool; `git diff --ignore-cr-at-eol --stat` against plain `--stat` tells a real change from line-ending churn.
 - **Multi-line commit messages via PowerShell here-strings get mangled** (lines starting `--` parse as options) — use `git commit -F <file>` or Git Bash.
