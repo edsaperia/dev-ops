@@ -54,6 +54,13 @@ Agents optimise for a green check, and some ways of getting one pass CI without 
 - **A check that ran nothing has not passed.** No result, or zero cases run, is a refusal, never a pass (Campaign: approvals merged on a "0 failures" check that had run nothing). Likewise *no checks yet* is not green, and a job passes when one of its runs passed, so a cancelled duplicate is not a failure either (Witch's release scripts, which also run with `set -euo pipefail` and a test merge first).
 - **A change meant to change nothing proves it.** A refactor shows the behaviour is identical (Witch: every PR runs a fixed-seed comparison of state and pictures, and any difference needs a written declaration of what changed and why); and running two cases back to back, interleaved or across a save and load must give the same result as each alone, which catches shared state (Witch).
 - **A suite skipped locally names the CI job that runs it,** and "all passed" in a FINAL says which suites ran (Topic: six real-database tests were quietly missing from a builder's "all passed").
+- **A gap is red, not green.** A case no rule covers fails the check instead of passing it (draft: its seat matrix exits 3 on a cell with no rule, and CI counts 3 as red), and so does a result that comes out empty everywhere.
+- **Coverage counts what was exercised,** not what exists: a card the probe never opens cannot pass for proof (draft).
+- **A recovery is still a failure.** A refused command fails the test even when the page recovers by itself, and a swallowed error is rethrown (draft).
+- **Assert what the user sees,** never the test helper's own report of what it did; and drive the real input path, so a walk that should type never pastes (draft).
+- **An instrument is named as one.** A script that measures but asserts nothing is called an instrument, not a guard, and a named guard that no workflow runs is flagged (draft).
+- **Every gate runs.** Passing tests are not a green tree when type-checking, lint and the rest are separate gates (draft: all eight).
+- **A hang is fixed at its cause, not with a timeout.** Draft's journey walk hung on 12-02: the cause was a half-faked build reloading in a loop, found by digging instead of bounding the hung call (draft #247, then looped 180 times without a hang).
 
 Where a project's linter can enforce one of these, a lint rule whose message says what to do instead beats a sentence here; existing cases go on a per-file allowlist with exact counts, so the list only shrinks. A ratchet can also compare each PR with its merge base instead of keeping a baseline file (big files and functions may shrink but not grow, no new import loops), with any escape made by a named commit trailer that the FINAL lists (Witch).
 
