@@ -23,15 +23,15 @@ Each heading below lists the kinds of preference worth recording. The suggestion
 ## What is theirs to decide
 
 - Deploys. *The owner's call: ask before anything deploys unless they have just asked to ship.*
-- Merges to `main`. *The owner's decision, on their questions page; the coordinator does the merge.*
-- Changes to the shared dev-ops files. *By pull request: the coordinator merges a change the owner chose on their page; the owner merges any they have not seen.*
+- Merges to `main`. *The owner's decision, taken in the coordinator's session; the coordinator does the merge.*
+- Changes to the shared dev-ops files. *By pull request: the coordinator merges a change the owner chose in the coordinator's session; the owner merges any they have not seen.*
 
 ## Working style
 
 - Restarts and nudges they must do by hand. *One tap: a button that copies the message and opens where it goes; a link they must open is a large button.*
 - Token budget. *Don't be precious, don't waste: quiet output for long watches, a measurement over a screenshot.*
 - Subagent model. *Name one model for every subagent, pass it explicitly, and review the choice when a new model is released.*
-- Projects off the page. *Any project whose coordinator they work with directly, in its session; say which in `projects.md`.*
+- Where they work. *Each project directly in its coordinator's session (claude.ai/code, web or mobile app); say anything particular to a project in `projects.md`.*
 
 ## Local machines
 

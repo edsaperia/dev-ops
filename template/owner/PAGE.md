@@ -1,19 +1,10 @@
-# <name>'s questions page and environment
+# <name>'s environment and daily review
 
-The facts of this owner's setup that the kit's files refer to by path: `claude/QUESTIONS-PAGE.md` (the page), `claude/SETUP.md` (the environment), `claude/IMPROVEMENT.md` (the daily review).
+The facts of this owner's setup that the kit's files refer to by path: `claude/SETUP.md` (the environment), `claude/IMPROVEMENT.md` (the daily review). The owner works with each coordinator directly in its session.
 
-## The page
+## Environment (the cloud environment's settings)
 
-- **Link:** <https://claude.ai/artifact/…> — published from `claude/questions-page.html` with `OWNER` set to their name.
-- **Artifact id:** <the uuid page-comment notifications carry>
-- **Access:** private to the owner.
-- **Published:** <date>; republished: <date: what changed>.
-
-## Environment variables (the cloud environment's settings)
-
-- `QUESTIONS_PAGE_IDS=<link id>,<artifact uuid>` — which page the page-contract mod guards; unset, it does nothing.
-- `QUESTIONS_RULES_REPO=<github owner>/dev-ops` — the dev-ops whose `main` the mod watches; unset, that check is off.
-- `CLAUDE_CODE_PLUGIN_DIRS=/home/user/dev-ops/.claude/skills/page-contract:/home/user/<project>/.claude/skills/page-contract` — dev-ops' copy first, then each project's.
+- Its network allowances and setup script, if the owner's projects need any (`claude/SETUP.md` B2, B3). The kit itself needs no environment variables.
 
 ## GitHub
 
@@ -21,4 +12,4 @@ The facts of this owner's setup that the kit's files refer to by path: `claude/Q
 
 ## The daily improvement review
 
-- The scheduled Routine's id and time, and the session it is bound to; its prompt is in the header of `IMPROVEMENT-LOG.md`.
+- The scheduled Routine's id and time, and the session it is bound to (the dev-ops coordinator's, where it reports); its prompt is in the header of `IMPROVEMENT-LOG.md`.
