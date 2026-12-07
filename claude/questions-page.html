@@ -168,6 +168,11 @@ textarea{width:100%;font:16px/1.45 var(--f-ui);color:var(--ink);background:var(-
 .cards{display:flex;flex-direction:column;gap:16px}
 /* with many cards a button pinned to the screen's foot belongs to a card not yet in view: each sits in its own card */
 .cards .actions{position:static;margin:0;padding:0;background:none}
+/* Retired 2026-12-07: the owner works with each coordinator in its own session; nothing writes here any more */
+.retired{background:var(--surface);border:1.5px solid var(--warn);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.retired h2{font:600 1.15rem/1.25 var(--f-head);margin:0;color:var(--warn)}
+.retired p{margin:0;color:var(--ink)}
+#wake,#rearm,#stuck,.actions,.notewrap,.opts,.copies{display:none!important}
 </style>
 </head>
 <body>
@@ -180,6 +185,11 @@ textarea{width:100%;font:16px/1.45 var(--f-ui);color:var(--ink);background:var(-
       <button id="tab-hist" aria-pressed="false">History</button>
     </nav>
   </header>
+  <section class="retired" role="note">
+    <h2>This page is retired</h2>
+    <p>Since 7 December 2026, each coordinator asks you in its own session, so nothing new appears here and answers here reach no one.</p>
+    <p>The items below are kept as a record. Anything still wanted was handed back to its coordinator to ask you there.</p>
+  </section>
   <p id="wake" class="wake" role="status" hidden><span class="dot" aria-hidden="true"></span><span id="wake-text"></span></p>
   <ul id="seen" class="seen" hidden></ul>
   <div id="rearm" class="rearm" hidden></div>
