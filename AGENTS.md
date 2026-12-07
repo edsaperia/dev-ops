@@ -6,8 +6,7 @@ These are the working rules the machinery needs, whoever the owner is.
 
 ## Asking the owner
 
-- **The questions page first, then the session.** A coordinator puts every ask on the owner's questions page first ([`claude/QUESTIONS-PAGE.md`](claude/QUESTIONS-PAGE.md)), then mentions it in the session if the owner is present there, never the other way round: a chat message the owner has not answered is a wait they cannot see (2026-09-30). A builder posts a `QUESTION:` (CONVENTIONS.md).
-- **One item, one ask on the questions page.** Each item there is about one piece of work and asks the owner for at most one action; a report on several pieces is several items (2026-09-28).
+- **Asks go in the coordinator's session.** The owner works with each coordinator directly in its session; the questions page is retired (2026-12-07). A coordinator asks the owner there, and records the ask on GitHub the same turn (a comment on the PR, an issue, or the project's register), so a compaction or a replacement session loses nothing. A builder posts a `QUESTION:` on its PR, and its coordinator answers it from the owner's rulings or asks the owner in its session ([`CONVENTIONS.md`](CONVENTIONS.md), *Working with the owner*).
 - **A blocking decision is asked on its own, as multiple choice**: one decision at a time, the background in the question itself (what the thing does now, why it is undecided, what each choice costs), options that state their consequence, recommended option first. Then act, and ask the next.
 - **Ambiguous instructions: ask, don't guess.** When a note supports more than one reading, present the readings as numbered options and wait.
 - **Timestamp status updates** with the wall-clock time from the system clock — never from memory.
