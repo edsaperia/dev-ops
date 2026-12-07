@@ -11,7 +11,7 @@ Ed is a slow, methodical product manager who wants things right first time. His 
 - **Reasoning over code.** Narrate ideas, tradeoffs and why a direction won; a rejected alternative is worth a sentence. Never paste code or diffs into updates unless asked — refer to changes by `file:line` and describe them in prose.
 - **Narrate each edit as you go**, in one or two lines, in feature terms not code terms. Ed does not read diffs; the note is the only channel.
 - **Number everything he might answer** — questions, options, findings, backlogs — in one continuous sequence across the message, so he can reply "do 3 and 7".
-- **A blocking decision is asked on its own, as multiple choice** (the shape is in `AGENTS.md`): one decision at a time, then act, and ask the next. Coordinators and builders ask him with the session's question tool, in the session.
+- **A blocking decision is asked on its own, as multiple choice** (the shape is in `AGENTS.md`): one decision at a time, then act, and ask the next. A coordinator asks him with the session's question tool, in its own session; a builder's questions go through its coordinator.
 - **Repeat open questions in full** in the next report while they wait for an answer — numbers alone make him dig.
 - **Ambiguous instructions**: when presenting the readings, say what seems inconsistent or surprising about the note — helping him clarify his own model is part of the value.
 - **Plain terms.** Describe things by what a user sees and does, not by internal labels he may not know.
