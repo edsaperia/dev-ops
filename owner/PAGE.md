@@ -9,7 +9,7 @@ The facts of Ed's own setup that the kit's files refer to by path. The kit says 
 
 ## Environment variables (the cloud environment's settings)
 
-`QUESTIONS_PAGE_IDS`, `QUESTIONS_RULES_REPO` and `CLAUDE_CODE_PLUGIN_DIRS` served only the page-contract mod, which is removed with the page. They are to be unset: the dev-ops coordinator asks Ed with an approval prompt (`update_environment`). Their old values are in git history. The environment now needs no variables of the kit's own.
+`QUESTIONS_PAGE_IDS`, `QUESTIONS_RULES_REPO` and `CLAUDE_CODE_PLUGIN_DIRS` served only the page-contract mod, which is removed with the page. `QUESTIONS_PAGE_IDS` and `QUESTIONS_RULES_REPO` were unset on 2026-12-07 (Ed approved in the dev-ops session). `CLAUDE_CODE_PLUGIN_DIRS` cannot be changed from a session; it is harmless, since a project's leftover copy of the mod does nothing without `QUESTIONS_PAGE_IDS`, and Ed can remove it in the environment's Settings whenever convenient. Their old values are in git history. The environment now needs no variables of the kit's own.
 
 ## GitHub
 
