@@ -57,7 +57,7 @@ The order the dev-ops coordinator follows when the owner brings a project in, ne
    Summarise this for the owner in the session.
 3. **Add the shared files** (dev-ops, by PR; with the owner's word to merge if `main` deploys):
    - `.claude/settings.json` with the standing permissions and `defaultMode: "auto"` (copy dev-ops's);
-   - a `CLAUDE.md`, if the project has none: what it is, how to test, whether `main` deploys, and a glossary heading.
+   - a `CLAUDE.md`, if the project has none: what it is, how to test, whether `main` deploys, a glossary heading, and the line *When this file describes the code differently from how it is, follow the code, say so, and fix this file in the same PR; when it is hard to tell which is right, ask the owner (a builder through its coordinator). Rules about how we work still win: see dev-ops `AGENTS.md`.*
 4. **Wire builders** (the owner, optional): A1–A5 above for `@claude` builders. This is the only step with a secret in it.
 5. **The cloud environment** (the owner; dev-ops gives the exact values in the ask):
    - network allowances (B2) and a setup script (B3), if the project needs them.
