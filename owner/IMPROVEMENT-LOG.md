@@ -102,6 +102,7 @@ The record kept by the daily improvement review ([`claude/IMPROVEMENT.md`](../cl
 | 2026-12-15 07:58 | all | Night Factor 22 (median 8 min, worst 40 min; 22 main deploys, all green), draft 1 (#250, dev-ops housekeeping: the code-over-stale-docs line, the page-contract mod removed; 52 min), TFGON 1 (#4, its ledger noting every change reaches main by PR, open 6.5 days; deployed green), dev-ops 1, Campaign 0 (no runs since 12-08: billing, day 14), Witch 0 (git), others 0 (API) | 8 min / 6.5 d (TFGON #4, a ledger PR waiting on a code PR) | — | — | 0 | — | — | — | 0 | 0 |
 | 2026-12-16 07:58 | all | Night Factor 38 (open → merged median 13 min, worst 14 h; 38 main deploys, all green), dev-ops 1, Campaign 0 (no runs since 12-08: billing, day 15), Witch 0 (git), others 0 (API) | 13 min / 14 h (Night Factor) | — | — | 0 | — | — | — | 0 | 0 |
 | 2026-12-17 07:58 | all | Night Factor 12 (open → merged median 19 min, worst 4.4 h; 12 main deploys, all green), Witch 3 merges (6 commits; git), dev-ops 1, Campaign 0 (no runs since 12-08: billing, day 16), others 0 (API) | 19 min / 4.4 h (Night Factor) | — | — | 0 | — | — | — | 0 | 0 |
+| 2026-12-18 07:58 | all | Night Factor 5 (median 8 min, worst 27 min; 5 main deploys, green), dev-ops 1, Campaign 0 (no runs since 12-08: billing, day 17), Witch 0 (git), others 0 (API) | 8 min (Night Factor) | — | — | 0 | — | — | — | 0 | 0 |
 
 ## Friction
 
