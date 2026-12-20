@@ -104,6 +104,7 @@ The record kept by the daily improvement review ([`claude/IMPROVEMENT.md`](../cl
 | 2026-12-17 07:58 | all | Night Factor 12 (open → merged median 19 min, worst 4.4 h; 12 main deploys, all green), Witch 3 merges (6 commits; git), dev-ops 1, Campaign 0 (no runs since 12-08: billing, day 16), others 0 (API) | 19 min / 4.4 h (Night Factor) | — | — | 0 | — | — | — | 0 | 0 |
 | 2026-12-18 07:58 | all | Night Factor 5 (median 8 min, worst 27 min; 5 main deploys, green), dev-ops 1, Campaign 0 (no runs since 12-08: billing, day 17), Witch 0 (git), others 0 (API) | 8 min (Night Factor) | — | — | 0 | — | — | — | 0 | 0 |
 | 2026-12-19 07:58 | all | Night Factor 4 (median 22 min, worst 20.6 h; 4 main deploys, green), dev-ops 2 (#168 numbers, #169 register), Campaign 0 (no runs since 12-08: billing, day 18), Witch 0 (git), others 0 (API) | 22 min / 20.6 h (Night Factor) | — | — | 0 | — | — | — | 0 | 0 |
+| 2026-12-20 07:58 | all | Night Factor 66 (open → merged median 45 min, worst 6.5 h; 32 main deploys, all green), dev-ops 1, Campaign 0 (no runs since 12-08: billing, day 19), Witch 0 (git), others 0 (API) | 45 min / 6.5 h (Night Factor) | — | — | 0 | — | — | — | 0 | 0 |
 
 ## Friction
 
