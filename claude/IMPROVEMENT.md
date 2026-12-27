@@ -25,6 +25,12 @@ A subagent (Opus) may gather the numbers; the coordinator checks them before the
 
 ## 3. The review, daily
 
+CI threshold crossings also trigger a review when observed, without waiting for
+the daily review. Follow [CI efficiency](../CI-EFFICIENCY.md): each 10-minute
+threshold resets only after a cause is corrected and comparable completed CI
+finishes below it. The daily review checks open reviews, reset evidence and
+predictions; it does not create duplicate reviews for unchanged crossings.
+
 1. **Check predictions due.** Each row of the *Changes* table whose check date has come: compare the numbers with the prediction and write the result. *Holds*: keep it. *Missed*: find out why and either fix it or propose undoing it. A change is never left unexamined.
 2. **Write today's numbers** and compare them with the last few rows. Each coordinator holds its own asks in its own session, so the review does not chase them (2026-12-07, with the questions page retired).
 3. **Read the friction log since the last review.** Group it by cause; a cause seen twice is a candidate.

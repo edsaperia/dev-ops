@@ -10,6 +10,7 @@ The kit is written for any owner. Everything about one particular owner — who 
 - [`CONVENTIONS.md`](CONVENTIONS.md) — the protocol between the owner, coordinators and builders: draft pull requests as the conversation, the comment prefixes, who merges.
 - [`claude/QUESTIONS-PAGE.md`](claude/QUESTIONS-PAGE.md) and [`claude/questions-page.html`](claude/questions-page.html) — the retired questions page (2026-12-07), kept as a record and as the frozen page's source.
 - [`claude/IMPROVEMENT.md`](claude/IMPROVEMENT.md) — the daily improvement review.
+- [`CI-EFFICIENCY.md`](CI-EFFICIENCY.md) — CI threshold reviews, reset evidence and reusable lessons from Witch's speedups.
 - [`claude/SETUP.md`](claude/SETUP.md) — wiring a project for Claude builders on GitHub Actions (`@claude`) and in cloud sessions, and taking on a project.
 - [`.github/workflows/claude-builder.yml`](.github/workflows/claude-builder.yml) — the shared builder workflow each project calls, from a copy of [`claude/project-stub.yml`](claude/project-stub.yml).
 - [`.claude/settings.json`](.claude/settings.json) — the standing permissions every project copies.
