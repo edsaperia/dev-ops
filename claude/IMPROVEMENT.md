@@ -36,7 +36,7 @@ A subagent (Opus) may gather the numbers; the coordinator checks them before the
 6. **Sweep finished builders.** Archive any builder session whose PRs are all merged or closed and that has been idle a day (CONVENTIONS.md, *A finished builder is archived*), and count them in the report.
 7. **Report** in the dev-ops coordinator's session: the headline numbers, what changed, what was checked, and the questions raised. Send the owner a phone notification (the PushNotification tool) only on days something needs them. On a quiet day the report is one line, and no notification is sent.
 
-**Monday's review also looks back a week**: it reads the trend across the week's rows and the week's friction as a whole, and trims anything in the method that has not earned its keep.
+**Monday's review also looks back a week**: it reads the trend across the week's rows and the week's friction as a whole, and trims anything in the method that has not earned its keep. It also lists, in its report, every ask of the owner still open in each project, with its age, read from the project's own record (its CLAUDE.md *Waiting on Ed* section or equivalent), so asks waiting in sessions the owner has not opened are seen once a week without a page (2026-12-28, C28).
 
 ## Cost
 
